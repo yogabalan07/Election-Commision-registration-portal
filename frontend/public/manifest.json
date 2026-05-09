@@ -1,0 +1,8 @@
+{
+  "short_name": "ECRP",
+  "name": "Election Commission Registration Portal",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e40af"
+}

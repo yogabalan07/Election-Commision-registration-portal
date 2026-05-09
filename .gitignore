@@ -1,0 +1,63 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+instance/
+*.db
+*.sqlite
+*.sqlite3
+logs/
+
+# Flask
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.production
+backend/.env
+frontend/.env
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Vite
+dist/
+dist-ssr/
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Secrets
+*.key
+*.pem
+*.crt
+
+# Uploads
+uploads/
+face_encodings/
+
+# Backend specific
+backend/instance/*.db
+backend/logs/*.log
+
+# Frontend specific
+frontend/dist/
+frontend/.vite/
